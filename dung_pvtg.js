@@ -700,7 +700,7 @@
     if (!host) return;
     host.innerHTML =
       '<div class="card" id="dungPvtgCard">' +
-      '<h2>Dụng Phương Vị &amp; Thời Gian (dung_pvtg.js)</h2>' +
+      '<h2>Dụng Phương Vị &amp; Thời Gian</h2>' +
       '<div class="row">' +
       '<div class="form-group"><label for="pvtgBirthYear">Năm sinh (≥ 1950):</label><input type="number" id="pvtgBirthYear" min="1950" value="1997" inputmode="numeric"></div>' +
       '<div class="form-group"><label for="pvtgTargetYear">Năm xét (≥ 1950):</label><input type="number" id="pvtgTargetYear" min="1950" value="2028" inputmode="numeric"></div>' +
@@ -795,3 +795,4 @@
   }
   document.addEventListener("nienbieu:ready", onReady);
 })(window);
+
